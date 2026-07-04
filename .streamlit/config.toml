@@ -1,0 +1,11 @@
+[theme]
+# Dark theme to match the reference screenshots (localhost:8501/8502)
+base = "dark"
+primaryColor = "#FF4B4B"          # red accent used by Streamlit's default focus/highlight border
+backgroundColor = "#0E1117"       # main app background (near-black)
+secondaryBackgroundColor = "#1B1F27"  # sidebar / widget background
+textColor = "#FAFAFA"
+font = "sans serif"
+
+[server]
+maxUploadSize = 200                # matches "Limit 200MB per file" shown in screenshots

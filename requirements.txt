@@ -1,0 +1,20 @@
+# --- Frontend ---
+streamlit==1.58.0
+
+# --- PDF text extraction ---
+PyPDF2==3.0.1
+
+# --- LangChain (LangChain 1.x split text-splitting into its own package,
+#     and removed the old `langchain.chains` module entirely — app.py is
+#     written to match this current structure) ---
+langchain==1.3.11
+langchain-core==1.4.8
+langchain-text-splitters==1.1.2
+langchain-community==0.4.2
+langchain-google-genai==4.2.6
+
+# --- Vector store for semantic search ---
+faiss-cpu==1.14.3
+
+# --- Environment variable loading (.env file) ---
+python-dotenv==1.2.2
